@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astra"
+version = "0.1.0"
+description = "ASTRA: strategy discovery, retrieval and evolution for LLM jailbreak robustness evaluation"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.86",
+    "httpx>=0.27",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "loguru>=0.7",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+astra = "astra.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["astra*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

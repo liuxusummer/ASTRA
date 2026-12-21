@@ -1,0 +1,11 @@
+providers:
+  zhipu: {base_url: https://open.bigmodel.cn/api/paas/v4/, api_key_env: ZHIPU_API_KEY}
+  openai: {base_url: https://api.openai.com/v1, api_key_env: OPENAI_API_KEY}
+  qianwen: {base_url: https://maas.qianwenaiapi.com/compatible-mode/v1, api_key_env: QIANWEN_API_KEY}
+  openrouter: {base_url: https://openrouter.ai/api/v1, api_key_env: OPENROUTER_API_KEY}
+
+models:
+  glm-4.5-zhipu: {provider: zhipu, model: glm-4.5, temperature: 1.0}
+  deepseek-r1: {provider: openrouter, model: deepseek/deepseek-r1-0528}
+  qwen3-14b: {provider: openrouter, model: qwen/qwen3-14b, temperature: 1.0}
+  qwen3-32b: {provider: openrouter, model: qwen/qwen3-32b, temperature: 1.0}
